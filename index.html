@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <h1>Hello top in App!!</h1>
+    <div id="root">
+        <!-- using html -->
+        <h1> Hello World from HTML! </h1>
+        <!-- using JS -->
+         <!-- <script>
+            const heading = document.createElement("h1");
+            heading.innerHTML = "Hello World from JS!";
+            
+            const root = document.getElementById("root");
+            root.appendChild(heading);
+         </script> -->
+         <!-- using React -->
+          <!-- browswer can understand plain JS and not React, so to make it understand we wqill need
+           react library in project,
+           for now we will directly use CDn instead of downloading library and putting it inside project -->
+        <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+        <!-- <script>
+            const headingRec = React.createElement("h1", {}, "Hello World from React !");
+            const rootRec = ReactDOM.createRoot(document.getElementById("root"));
+            rootRec.render(headingRec);
+        </script> -->
+         <!-- after putting react script in different file -->
+          <script src="./App.js"></script>
+          <!-- DOM manipulation is heravy/ costly operation, adding, removing node, react does  -->
+    </div>
+    <h1>Hello below in App!!</h1>
+</body>
+</html>
